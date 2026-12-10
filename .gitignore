@@ -1,0 +1,5 @@
+.venv/
+__pycache__/
+circuit_large.png
+circuit_small.png
+histogram.png
